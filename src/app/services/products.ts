@@ -1,9 +1,8 @@
-import { Injectable } from '@angular/core';
-import { productos } from '../pages/products/products';
+import  { Injectable } from '@angular/core'
 
 
+export interface Product{
 
-export interface Products{
   id:number;
   nombre:string;
   descripcion:string;
@@ -11,24 +10,51 @@ export interface Products{
   imagen:string;
 }
 
-@Injectable({
-  providedIn: 'root',
+
+@Injectable({  providedIn: 'root'
 })
-export class ProductsService {
- constructor() { }
-  private products:Products[] = [
-    {
-      id: 1,
-      nombre: 'chopera 250',
+
+
+
+
+
+export class Products {
+  private products:Product[] =  [ {      
+      id: 1,  
+      nombre: 'ducati-1098.jpg',
       descripcion: 'moderna y economica',
       precio: 3900,
-      imagen: 'chopera.jpg',
+      imagen: '/Imágenes/ducati-1098.jpg',
       
+    },
+    {
+      id: 2,
+      nombre: 'moto roja.jpg',
+      descripcion: 'veloz y comoda',
+      precio: 5400,
+      imagen: '/Imágenes/moto roja.jpg',
+    },
+    {
+      id:3,
+      nombre:'OIP.jpg',
+      descripcion:'liviana y agil',
+      precio:4100,
+      imagen:'/Imágenes/OIP.jpg',
+
+      
+    },
+    {
+      id:4,
+      nombre:'70702-dikemoon.jpg',
+      descripcion:'ultimo modelo',
+      precio:6900,
+      imagen:"/Imágenes/70702-dikemoon.jpg",
     }
   
 
-  ] ;
-  getProducts(): Products[] {
+  ] 
+   constructor() { }
+  getProducts(): Product[] {
     return this.products;
   }
    

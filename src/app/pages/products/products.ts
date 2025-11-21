@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { ProductsService } from '../../services/products';
+import { Product} from '../../services/products'; 
 import { Products } from '../../services/products';
 
 @Component({
@@ -8,12 +8,17 @@ import { Products } from '../../services/products';
   templateUrl: './products.html',
   styleUrl: './products.css',
 })
-export class productos{
- productos : Products[] | undefined
- constructor(private ProductService:ProductsService){
-  this.productos = this.ProductService.getProducts();
+
+export class Productos {
+  productos : Product[] = [];
+ constructor(private  product:Products) {
+  this.productos = this.product.getProducts();
+
+ }
+
+
   }
   
 
- }
+ 
 

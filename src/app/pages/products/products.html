@@ -1,13 +1,20 @@
 <h1>Nuestros Productos</h1>
 <img src="/Imágenes/motorojayblanca.jpg" alt="moto">
-<section class="Productos">
+<section class="productos">
     @for (producto of productos; track producto.id) {
         <article class="producto">
             <img [src]="producto.imagen" [alt]="producto.nombre">
             <h3>{{producto.nombre}}</h3>
             <p>{{producto.descripcion}}</p>
             <strong>{{producto.precio}}</strong>
+            <br>
+            <button>ver mas</button>
         </article>
-    }
 
+    
+        
+
+    }
 </section>
+
+
